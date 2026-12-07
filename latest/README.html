@@ -230,8 +230,11 @@ else you need to specify a different path here.</p>
 <p>Default: <code>false</code></p>
 <p>Type: <code>bool</code></p>
 <h2 id="aide_fetch_db">aide_fetch_db</h2>
-<p>Fetches database from the remote nodes to store it on the controller
-node</p>
+<p>Fetches the database that <code>aide_init</code> creates on the
+remote nodes and stores it on the controller node, instead of installing
+it on the remote nodes. <code>aide_check</code> then checks against the
+fetched database, and <code>aide_update</code> always fetches the
+updated one. Without one of these actions it has no effect.</p>
 <p>Default: <code>false</code></p>
 <p>Type: <code>bool</code></p>
 <h2 id="aide_check">aide_check</h2>
